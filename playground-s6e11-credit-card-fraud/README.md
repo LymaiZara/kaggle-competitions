@@ -1,8 +1,8 @@
-Predicting Credit Card Fraud
-Kaggle Playground Series - Season 6 Episode 11
+## Predicting Credit Card Fraud
+### Kaggle Playground Series - Season 6 Episode 11
 
-Goal: predict credit card fraud
-Workflow:
+###### 1. Goal: predict credit card fraud
+###### 2. Workflow:
 >- built a LogisticRegression pipeline
 >- tuned hyperparameter C
 >- compared its performance with a HistGradientBoostingClassifier using a roc_auc cross validation
