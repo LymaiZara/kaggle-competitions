@@ -1,2 +1,2 @@
 # kaggle-competitions
-kaggle playground competitions I've participated in
+code repository for kaggle educative playground competitions I've participated in
