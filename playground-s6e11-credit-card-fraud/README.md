@@ -7,3 +7,6 @@
 >- tuned hyperparameter C
 >- compared its performance with a HistGradientBoostingClassifier using a roc_auc cross validation
 >- submitted predictions for fraud on the test dataset 
+
+###### Author: Helene Dupont
+###### AI Credits: systematic review by _Claude Code Anthropic_, autonomous code writing
